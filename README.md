@@ -74,6 +74,3 @@ time - expected behavior for a near-null effect, not a bug. The direction and
 significance of the main findings are stable across runs; the third decimal
 place of an odds ratio isn't going to be.
 
-## Use of generative AI
-
-Generative AI (Claude, Anthropic) was used to assist with portions of the code development and repository documentation. All outputs were critically reviewed, verified, and, where necessary, modified by the author, who takes full responsibility for the repository and its contents
